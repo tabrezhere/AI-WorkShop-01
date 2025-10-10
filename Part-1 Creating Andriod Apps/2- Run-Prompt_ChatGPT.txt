@@ -1,0 +1,9 @@
+i want to create a Tic-Tac-TOE game so generate the mobile responsive code for HTML,CSS,and JavaScript add a linear gradient color in the background, show the player win and draw in new screen and a button for new game
+
+Go to : https://codepen.io/pen/ 
+
+Paste the HTML,CSS,Javascript code in test the app functionality
+
+
+Note: Adjust the command according to your needs until you are satisfied with the application.
+Ex: change background, font etc.

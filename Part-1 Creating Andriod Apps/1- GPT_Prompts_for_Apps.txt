@@ -1,0 +1,1 @@
+i want to create a Tic-Tac-TOE game so generate the mobile responsive code for HTML,CSS,and JavaScript add a linear gradient color in the background,show the player win and draw in new screen and a button for new game

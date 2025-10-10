@@ -1,0 +1,3 @@
+After testing : https://codepen.io/pen/ 
+
+Save ChatGPT generated code in local computer in a separate folder. 
